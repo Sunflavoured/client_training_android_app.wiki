@@ -11,7 +11,7 @@ Tato wiki slouží jako technický návod, jak je implementována celá logika -
 
 ### Obsah
 
-* [1. AddExerciseFragment - Sběr dat](./1-AddExerciseFragment-Sběr-dat.md)
-* [2. SelectMuscleGroupsFragment - Výběr partií](./2-SelectMuscleGroupsFragment-Výběr-partií.md)
-* [3. Komunikace mezi fragmenty - Posílání dat](./3-Komunikace-mezi-fragmenty-Posílání-dat.md)
-* [4. Uložení a zobrazení - Databáze a Flow](./4-Uložení-a-zobrazení-Databáze-a-Flow.md)
+- [1. AddExerciseFragment - Sběr dat](./1-AddExerciseFragment-Sběr-dat.md)
+- [2. SelectMuscleGroupsFragment - Výběr partií](./2-SelectMuscleGroupsFragment-Výběr-partií.md)
+- [3. Komunikace mezi fragmenty - Posílání dat](./3-Komunikace-mezi-fragmenty-Posílání-dat.md)
+- [4. Uložení a zobrazení - Databáze a Flow](./4-Uložení-a-zobrazení-Databáze-a-Flow.md)
