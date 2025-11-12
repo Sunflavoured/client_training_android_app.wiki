@@ -12,6 +12,7 @@ Komunikace: Přenos dat mezi obrazovkami (jak se partie dostanou zpět do formul
 Uložení a zobrazení: Uložení cviku do databáze a jeho automatické zobrazení v seznamu.
 
 Obsah
+
 [1. AddExerciseFragment - Sběr dat](https://www.google.com/search?q=./1-AddExerciseFragment-Sb%C4%9Br-dat.md)
 
 [2. SelectMuscleGroupsFragment - Výběr partií](https://www.google.com/search?q=./2-SelectMuscleGroupsFragment-V%C3%BDb%C4%9Br-parti%C3%AD.md)
