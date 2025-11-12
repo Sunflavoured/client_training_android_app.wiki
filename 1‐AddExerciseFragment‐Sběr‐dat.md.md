@@ -41,3 +41,5 @@ private fun setupMuscleGroupsDropdown() {
 ```
 
 Tím zajistíme, že uživatel je přesměrován na specializovanou obrazovku pro výběr.
+
+Další krok -> [2. SelectMuscleGroupsFragment - Výběr partií](./2-SelectMuscleGroupsFragment-Výběr-partií.md)
