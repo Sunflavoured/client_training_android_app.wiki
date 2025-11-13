@@ -22,3 +22,5 @@ Tento fragment má jediný úkol: zobrazit seznam všech svalových partií a um
         * `btnCancel`: Pouze zavolá `findNavController().popBackStack()` (vrátí se zpět beze změny).
         * `btnConfirm`: Zavolá pomocnou funkci `sendResultAndClose(adapter.getSelectedGroups())`, která odešle data zpět.
         * `btnClear`: Zavolá `sendResultAndClose(emptyList())`, čímž efektivně vymaže výběr.
+
+Další krok: [3. Komunikace mezi fragmenty - Posílání dat](./3-Komunikace-mezi-fragmenty-Posílání-dat.md)
