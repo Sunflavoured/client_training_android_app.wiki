@@ -2,7 +2,7 @@
 
 **Vítejte v dokumentaci pro funkci "Přidat cvik" v aplikaci `training_app`.**
 
-> [!NOTE] INFO
+> INFO:
 > Tato wiki slouží jako technický návod, jak je implementována celá logika - od kliknutí na tlačítko "Přidat" až po zobrazení nového cviku v hlavním seznamu.
 
 
