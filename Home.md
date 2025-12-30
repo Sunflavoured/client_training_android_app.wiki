@@ -1,25 +1,20 @@
-# 📖 Wiki: Vytvoření nového cviku
+# Trainer App - Dokumentace
 
-**Vítejte v dokumentaci pro funkci "Přidat cvik" v aplikaci `training_app`.**
+Aplikace pro osobní trenéry umožňující správu klientů, evidenci měření, knihovnu cviků a tvorbu tréninkových plánů.
 
-> INFO:
-> Tato wiki slouží jako technický návod, jak je implementována celá logika - od kliknutí na tlačítko "Přidat" až po zobrazení nového cviku v hlavním seznamu.
+## Tech Stack
+* **Jazyk:** Kotlin
+* **Architektura:** MVVM (Model-View-ViewModel)
+* **UI:** XML Layouts + ViewBinding
+* **Databáze:** Room Database (SQLite wrapper)
+* **Asynchronní operace:** Kotlin Coroutines & Flow
+* **Navigace:** Android Jetpack Navigation Component (Single Activity Architecture)
 
-
-
-
- Funkce je rozdělena do několika klíčových částí:
-
-1.  **Sběr dat:** Formulář pro zadání základních údajů o cviku.
-2.  **Výběr partií:** Samostatná obrazovka pro výběr svalových skupin.
-3.  **Komunikace:** Přenos dat mezi obrazovkami (jak se partie dostanou zpět do formuláře).
-4.  **Uložení a zobrazení:** Uložení cviku do databáze a jeho automatické zobrazení v seznamu.
-
----
-
-### Obsah
-
-- [1. AddExerciseFragment - Sběr dat](./1-AddExerciseFragment-Sběr-dat.md)
-- [2. SelectMuscleGroupsFragment - Výběr partií](./2-SelectMuscleGroupsFragment-Výběr-partií.md)
-- [3. Komunikace mezi fragmenty - Posílání dat](./3-Komunikace-mezi-fragmenty-Posílání-dat.md)
-- [4. Uložení a zobrazení - Databáze a Flow](./4-Uložení-a-zobrazení-Databáze-a-Flow.md)
+## Struktura projektu (Packages)
+* `ui`: Fragmenty, Adaptery, ViewModely (rozděleno dle features: `client`, `exercise`, `training`).
+* `data`:
+    * `database`: Room Database konfigurace.
+    * `dao`: Data Access Objects (SQL dotazy).
+    * `entity`: Definice tabulek (@Entity).
+    * `repository`: Abstrakce nad daty pro ViewModely.
+* `model`: Doménové modely a pomocné třídy (data classes bez Room anotací).
